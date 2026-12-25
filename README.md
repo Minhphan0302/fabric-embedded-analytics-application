@@ -1,9 +1,10 @@
 <p align="center"><img src="frontend/src/assets/fabric-logo.png" width="80" alt="Microsoft Fabric logo"></p>
 <h1 align="center">Fabric Embedded Business Reports Analytics</h1>
 <p align="center"><strong>Enterprise Business Intelligence & Report Access Management</strong></p>
-<p align="center">Microsoft Fabric integration architecture · Power BI Embedded patterns · Data Engineering · Application Engineering</p>
+<p align="center">Microsoft Fabric Apps · Rayfin · Power BI Embedded · Data Engineering · Application Engineering</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Microsoft_Fabric-Reference-008575?style=for-the-badge" alt="Fabric">
+<img src="https://img.shields.io/badge/Rayfin-SDK_Reference-008575?style=for-the-badge" alt="Rayfin SDK">
 <img src="https://img.shields.io/badge/Power_BI-Reference-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
 <img src="https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react" alt="React">
 <img src="https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
@@ -88,17 +89,56 @@ The public demonstration uses synthetic datasets and simulated application servi
 
 ## 🏗️ Solution Architecture
 
-### Enterprise integration — reference only
+### Enterprise Integration — Microsoft Fabric Apps & Rayfin
 
 ![Enterprise Architecture](docs/diagrams/enterprise-architecture.svg)
 
-The enterprise diagram describes a generalized target integration, not infrastructure deployed by this repository.
+The enterprise reference architecture adopts a Fabric-native application development approach using **Rayfin SDK and Microsoft Fabric Apps**.
+
+The solution separates application hosting, user authentication, report authorization, embedded analytics, and operational data management into distinct architectural layers.
+
+| Component | Responsibility |
+|---|---|
+| Microsoft Fabric Apps | Managed application hosting environment |
+| Rayfin SDK | Application development and backend integration |
+| Microsoft Entra ID | Business user authentication |
+| Backend functions | Trusted identity validation and report authorization |
+| Service Principal | Application-level authentication with Microsoft APIs |
+| Power BI Embedded | Report metadata retrieval and embed token generation |
+| Fabric SQL | User permissions, report access and operational records |
+| Fabric Pipeline | Automated permission synchronization |
+| Dataflow Gen2 | Source data ingestion and transformation |
+| Fabric Workspace | Power BI reports and semantic models |
+
+The enterprise diagram represents the target integration architecture. The public portfolio implements a browser-based simulation rather than deploying these enterprise services.
 
 ## 🔗 High-Level Integration Workflow
 
 ![Authorization Sequence](docs/diagrams/authorization-sequence.svg)
 
-**Enterprise design principles:** derive caller identity from trusted authentication context, never from a browser-supplied email; separate service principal credentials from end-user permissions; reauthorize each embed request and renewal; keep application tokens and secrets on the backend. Effective identity and configured RLS roles are supplied by the backend where applicable. Actual row filtering depends on semantic model rules and must be independently validated.
+### Report Access and Embedding Lifecycle
+
+1. A business user accesses the application hosted through Microsoft Fabric Apps.
+2. Microsoft Entra ID establishes the authenticated user identity.
+3. Rayfin backend functions validate application access and report-level permissions against the authorization store.
+4. The backend acquires an application access token using a Microsoft Entra ID service principal.
+5. Power BI REST APIs return report metadata and generate a scoped embed token.
+6. The frontend renders the authorized Power BI report using the embedding client.
+7. Before token expiration, the application requests renewal and the backend revalidates report permissions.
+
+### Security and Authorization Principles
+
+- Derive caller identity from trusted authentication context.
+- Never trust browser-supplied email addresses as proof of identity.
+- Separate service principal credentials from end-user permissions.
+- Keep application credentials and API access tokens on the backend.
+- Return only the required embedding configuration and scoped embed token.
+- Reauthorize each embed request and token renewal.
+- Supply effective identity and configured RLS roles where applicable.
+
+Actual row-level security enforcement depends on the semantic model configuration and must be independently validated.
+
+The public demo simulates this lifecycle without connecting to a live Microsoft tenant.
 
 ## 🔐 Authentication & Authorization
 
@@ -151,14 +191,40 @@ Application data: 5 users, 8 reports, 69 access records, 3 sync-admin records, 9
 
 ## 🛠️ Technology Stack
 
+### Public Demo — Implemented
+
 | Layer | Technology |
 |---|---|
 | Frontend | React 19, TypeScript 5.8, CSS, SVG |
 | Build | Vite 6.4, Node.js 24, npm |
-| Data | Python, JSON, fact/dimension modeling |
-| Tests | Node.js test runner, Python unittest |
-| CI/CD | GitHub Actions, GitHub Pages |
-| Enterprise reference | Fabric SQL, Fabric Pipeline, Dataflow Gen2, Entra ID, Power BI REST API |
+| Application services | Typed TypeScript mock services |
+| Data engineering | Python, JSON, fact/dimension modeling |
+| Authentication | Synthetic identity simulation |
+| Authorization | Role-based access simulation |
+| Testing | Node.js test runner, Python unittest |
+| CI/CD | GitHub Actions |
+| Hosting | GitHub Pages |
+
+### Enterprise Integration — Reference Architecture
+
+| Layer | Technology |
+|---|---|
+| Application development | Microsoft Rayfin SDK |
+| Application hosting | Microsoft Fabric Apps |
+| Deployment tooling | Rayfin CLI |
+| Backend integration | Rayfin backend functions |
+| User authentication | Microsoft Entra ID |
+| API authentication | Microsoft Entra ID Service Principal |
+| Embedded analytics | Power BI Embedded — App Owns Data |
+| API integration | Power BI REST APIs, Fabric REST APIs |
+| Analytics platform | Microsoft Fabric |
+| Authorization store | Fabric SQL |
+| Data integration | Dataflow Gen2 |
+| Orchestration | Fabric Pipeline |
+| Semantic layer | Power BI semantic models |
+| Operational monitoring | Synchronization history and backend diagnostics |
+
+Enterprise technologies are documented integration references, not dependencies or live services deployed by the public demonstration.
 
 ## 🚀 CI/CD Pipeline
 
@@ -343,6 +409,8 @@ These are local build measurements, not browser load-time or production latency 
 
 | Capability | Public demo | Enterprise reference |
 |---|---|---|
+| Hosting | GitHub Pages | Microsoft Fabric Apps |
+| Application framework | React and TypeScript | Rayfin SDK integration |
 | Identity | Synthetic account picker | Entra ID / SSO |
 | Authorization | Browser-side simulation | Trusted server-side checks |
 | Reports | React and SVG | Power BI Embedded |
