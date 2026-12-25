@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/GitHub_Actions-CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
 </p>
 <p align="center"><strong>8 Dashboards · 69 KPI Cards · 39,572 Synthetic Records · 70 Local Tests Passed</strong></p>
-<p align="center">🚀 Interactive Demo — deployment pending</p>
+<p align="center">🚀 Interactive Demo — Live on GitHub Pages</p>
 
 ---
 
@@ -128,14 +128,14 @@ Application data: 5 users, 8 reports, 69 access records, 3 sync-admin records, 9
 | Build | Vite 6.4, Node.js 24, npm |
 | Data | Python, JSON, fact/dimension modeling |
 | Tests | Node.js test runner, Python unittest |
-| CI/CD | GitHub Actions, GitHub Pages target |
+| CI/CD | GitHub Actions, GitHub Pages |
 | Enterprise reference | Fabric SQL, Fabric Pipeline, Dataflow Gen2, Entra ID, Power BI REST API |
 
 ## 🚀 CI/CD Pipeline
 
 ![Ci Cd](docs/diagrams/ci-cd.svg)
 
-Two workflows are configured: [CI](.github/workflows/ci.yml) and [deployment](.github/workflows/deploy.yml). Deployment runs its own validation gate. Hosted execution has not yet been verified.
+Two workflows are configured: [CI](.github/workflows/ci.yml) and [deployment](.github/workflows/deploy.yml). Deployment runs its own validation gate. Both workflows have been successfully executed on GitHub-hosted runners.
 
 ## 🌐 Interactive Demo — Report Access Management
 
@@ -146,7 +146,7 @@ No installation or Microsoft account is required. Select a demo
 identity to explore the simulated report access permissions.
 <!-- DEMO-LINK-END -->
 
-**Deployment status:** GitHub Pages publication pending. Run locally using the instructions below.
+**Deployment status:** Successfully deployed to GitHub Pages. The public application has been verified using Playwright across all eight dashboards.
 
 1. Select **Sign in** and choose a synthetic identity.
 2. Explore the permitted reports in the sidebar.
