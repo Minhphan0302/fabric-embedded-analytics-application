@@ -135,7 +135,7 @@ Service principal credentials must remain server-side.
 Production deployment should use secure secret management,
 least-privilege access, and appropriate tenant configuration.
 
-### Recruiter Walkthrough
+### Interactive Demo Walkthrough
 
 1. Open the published application.
 2. Select Sign in and choose System Administrator.
