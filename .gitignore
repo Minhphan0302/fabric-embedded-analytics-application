@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+**/secrets.generated.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local configuration
+.mcp.json
+.vscode/
+
+# Internal backups
+backup-rayfin-entities/
+deployment-backup/
+*.backup
+
+# Private data
+data/raw/
+data/private/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Logs
+*.log
