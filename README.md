@@ -1,7 +1,7 @@
 <p align="center"><img src="frontend/src/assets/fabric-logo.png" width="80" alt="Microsoft Fabric logo"></p>
 <h1 align="center">Fabric Embedded Business Reports Analytics</h1>
 <p align="center"><strong>Enterprise Business Intelligence & Report Access Management</strong></p>
-<p align="center">Microsoft Fabric Apps · Rayfin · Power BI Embedded · Data Engineering · Application Engineering</p>
+<p align="center">Microsoft Fabric Apps · Rayfin · Power BI Embedded · <strong>Business Intelligence Analyst</strong></p>
 <p align="center">
 <img src="https://img.shields.io/badge/Microsoft_Fabric-Reference-008575?style=for-the-badge" alt="Fabric">
 <img src="https://img.shields.io/badge/Rayfin-SDK_Reference-008575?style=for-the-badge" alt="Rayfin SDK">
@@ -436,6 +436,6 @@ Known limitation: finance and energy synthetic datasets have a utilities cost re
 
 ## 👨‍💻 Author
 
-**Minh Phan** — Data Engineering | Microsoft Fabric | Power BI | Data Analytics
+**Minh Phan — Business Intelligence Analyst** — Data Engineering | Microsoft Fabric | Power BI | Data Analytics
 
 [GitHub Profile](https://github.com/Minhphan0302)
