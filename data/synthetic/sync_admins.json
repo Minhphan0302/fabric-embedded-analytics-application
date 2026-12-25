@@ -1,0 +1,26 @@
+[
+  {
+    "sync_admin_id": "ADM001",
+    "user_id": "USR001",
+    "environment": "DEV",
+    "can_trigger_sync": true,
+    "can_view_history": true,
+    "is_active": true
+  },
+  {
+    "sync_admin_id": "ADM002",
+    "user_id": "USR001",
+    "environment": "UAT",
+    "can_trigger_sync": true,
+    "can_view_history": true,
+    "is_active": true
+  },
+  {
+    "sync_admin_id": "ADM003",
+    "user_id": "USR001",
+    "environment": "PROD",
+    "can_trigger_sync": true,
+    "can_view_history": true,
+    "is_active": true
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "category_id": "CAT001",
+    "category_name": "Electrical"
+  },
+  {
+    "category_id": "CAT002",
+    "category_name": "Mechanical"
+  },
+  {
+    "category_id": "CAT003",
+    "category_name": "Plumbing"
+  },
+  {
+    "category_id": "CAT004",
+    "category_name": "HVAC"
+  },
+  {
+    "category_id": "CAT005",
+    "category_name": "Cleaning"
+  },
+  {
+    "category_id": "CAT006",
+    "category_name": "Security"
+  },
+  {
+    "category_id": "CAT007",
+    "category_name": "General Maintenance"
+  },
+  {
+    "category_id": "CAT008",
+    "category_name": "IT Infrastructure"
+  }
+]

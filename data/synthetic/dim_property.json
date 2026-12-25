@@ -1,0 +1,170 @@
+[
+  {
+    "property_id": "PROP001",
+    "property_name": "Property 01",
+    "region_id": "REG001",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 6639
+  },
+  {
+    "property_id": "PROP002",
+    "property_name": "Property 02",
+    "region_id": "REG002",
+    "property_type": "Retail",
+    "floor_area_sqm": 21049
+  },
+  {
+    "property_id": "PROP003",
+    "property_name": "Property 03",
+    "region_id": "REG003",
+    "property_type": "Residential",
+    "floor_area_sqm": 14144
+  },
+  {
+    "property_id": "PROP004",
+    "property_name": "Property 04",
+    "region_id": "REG004",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 49348
+  },
+  {
+    "property_id": "PROP005",
+    "property_name": "Property 05",
+    "region_id": "REG001",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 43698
+  },
+  {
+    "property_id": "PROP006",
+    "property_name": "Property 06",
+    "region_id": "REG002",
+    "property_type": "Mixed Use",
+    "floor_area_sqm": 7082
+  },
+  {
+    "property_id": "PROP007",
+    "property_name": "Property 07",
+    "region_id": "REG003",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 11140
+  },
+  {
+    "property_id": "PROP008",
+    "property_name": "Property 08",
+    "region_id": "REG004",
+    "property_type": "Residential",
+    "floor_area_sqm": 20247
+  },
+  {
+    "property_id": "PROP009",
+    "property_name": "Property 09",
+    "region_id": "REG001",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 41781
+  },
+  {
+    "property_id": "PROP010",
+    "property_name": "Property 10",
+    "region_id": "REG002",
+    "property_type": "Residential",
+    "floor_area_sqm": 47590
+  },
+  {
+    "property_id": "PROP011",
+    "property_name": "Property 11",
+    "region_id": "REG003",
+    "property_type": "Mixed Use",
+    "floor_area_sqm": 19446
+  },
+  {
+    "property_id": "PROP012",
+    "property_name": "Property 12",
+    "region_id": "REG004",
+    "property_type": "Mixed Use",
+    "floor_area_sqm": 43618
+  },
+  {
+    "property_id": "PROP013",
+    "property_name": "Property 13",
+    "region_id": "REG001",
+    "property_type": "Retail",
+    "floor_area_sqm": 5425
+  },
+  {
+    "property_id": "PROP014",
+    "property_name": "Property 14",
+    "region_id": "REG002",
+    "property_type": "Residential",
+    "floor_area_sqm": 32696
+  },
+  {
+    "property_id": "PROP015",
+    "property_name": "Property 15",
+    "region_id": "REG003",
+    "property_type": "Retail",
+    "floor_area_sqm": 23210
+  },
+  {
+    "property_id": "PROP016",
+    "property_name": "Property 16",
+    "region_id": "REG004",
+    "property_type": "Residential",
+    "floor_area_sqm": 19110
+  },
+  {
+    "property_id": "PROP017",
+    "property_name": "Property 17",
+    "region_id": "REG001",
+    "property_type": "Retail",
+    "floor_area_sqm": 11698
+  },
+  {
+    "property_id": "PROP018",
+    "property_name": "Property 18",
+    "region_id": "REG002",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 29898
+  },
+  {
+    "property_id": "PROP019",
+    "property_name": "Property 19",
+    "region_id": "REG003",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 28526
+  },
+  {
+    "property_id": "PROP020",
+    "property_name": "Property 20",
+    "region_id": "REG004",
+    "property_type": "Retail",
+    "floor_area_sqm": 44565
+  },
+  {
+    "property_id": "PROP021",
+    "property_name": "Property 21",
+    "region_id": "REG001",
+    "property_type": "Retail",
+    "floor_area_sqm": 7847
+  },
+  {
+    "property_id": "PROP022",
+    "property_name": "Property 22",
+    "region_id": "REG002",
+    "property_type": "Mixed Use",
+    "floor_area_sqm": 40142
+  },
+  {
+    "property_id": "PROP023",
+    "property_name": "Property 23",
+    "region_id": "REG003",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 29807
+  },
+  {
+    "property_id": "PROP024",
+    "property_name": "Property 24",
+    "region_id": "REG004",
+    "property_type": "Commercial Office",
+    "floor_area_sqm": 41178
+  }
+]

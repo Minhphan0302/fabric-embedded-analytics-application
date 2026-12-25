@@ -1,0 +1,3842 @@
+[
+  {
+    "asset_id": "AST0001",
+    "asset_name": "Asset 0001",
+    "property_id": "PROP001",
+    "asset_type": "Water Pump",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0002",
+    "asset_name": "Asset 0002",
+    "property_id": "PROP001",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0003",
+    "asset_name": "Asset 0003",
+    "property_id": "PROP001",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0004",
+    "asset_name": "Asset 0004",
+    "property_id": "PROP001",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2017,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0005",
+    "asset_name": "Asset 0005",
+    "property_id": "PROP001",
+    "asset_type": "Fire Protection",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0006",
+    "asset_name": "Asset 0006",
+    "property_id": "PROP001",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0007",
+    "asset_name": "Asset 0007",
+    "property_id": "PROP001",
+    "asset_type": "Security System",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0008",
+    "asset_name": "Asset 0008",
+    "property_id": "PROP001",
+    "asset_type": "Security System",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0009",
+    "asset_name": "Asset 0009",
+    "property_id": "PROP001",
+    "asset_type": "Generator",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0010",
+    "asset_name": "Asset 0010",
+    "property_id": "PROP001",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0011",
+    "asset_name": "Asset 0011",
+    "property_id": "PROP001",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0012",
+    "asset_name": "Asset 0012",
+    "property_id": "PROP001",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0013",
+    "asset_name": "Asset 0013",
+    "property_id": "PROP001",
+    "asset_type": "Water Pump",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0014",
+    "asset_name": "Asset 0014",
+    "property_id": "PROP001",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0015",
+    "asset_name": "Asset 0015",
+    "property_id": "PROP001",
+    "asset_type": "Security System",
+    "installation_year": 2018,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0016",
+    "asset_name": "Asset 0016",
+    "property_id": "PROP001",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0017",
+    "asset_name": "Asset 0017",
+    "property_id": "PROP001",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0018",
+    "asset_name": "Asset 0018",
+    "property_id": "PROP001",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0019",
+    "asset_name": "Asset 0019",
+    "property_id": "PROP001",
+    "asset_type": "Lighting System",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0020",
+    "asset_name": "Asset 0020",
+    "property_id": "PROP001",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0021",
+    "asset_name": "Asset 0021",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0022",
+    "asset_name": "Asset 0022",
+    "property_id": "PROP002",
+    "asset_type": "Water Pump",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0023",
+    "asset_name": "Asset 0023",
+    "property_id": "PROP002",
+    "asset_type": "Security System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0024",
+    "asset_name": "Asset 0024",
+    "property_id": "PROP002",
+    "asset_type": "Fire Protection",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0025",
+    "asset_name": "Asset 0025",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0026",
+    "asset_name": "Asset 0026",
+    "property_id": "PROP002",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0027",
+    "asset_name": "Asset 0027",
+    "property_id": "PROP002",
+    "asset_type": "Water Pump",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0028",
+    "asset_name": "Asset 0028",
+    "property_id": "PROP002",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0029",
+    "asset_name": "Asset 0029",
+    "property_id": "PROP002",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2016,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0030",
+    "asset_name": "Asset 0030",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0031",
+    "asset_name": "Asset 0031",
+    "property_id": "PROP002",
+    "asset_type": "Fire Protection",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0032",
+    "asset_name": "Asset 0032",
+    "property_id": "PROP002",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0033",
+    "asset_name": "Asset 0033",
+    "property_id": "PROP002",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0034",
+    "asset_name": "Asset 0034",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0035",
+    "asset_name": "Asset 0035",
+    "property_id": "PROP002",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0036",
+    "asset_name": "Asset 0036",
+    "property_id": "PROP002",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0037",
+    "asset_name": "Asset 0037",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0038",
+    "asset_name": "Asset 0038",
+    "property_id": "PROP002",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0039",
+    "asset_name": "Asset 0039",
+    "property_id": "PROP002",
+    "asset_type": "Security System",
+    "installation_year": 2017,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0040",
+    "asset_name": "Asset 0040",
+    "property_id": "PROP002",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0041",
+    "asset_name": "Asset 0041",
+    "property_id": "PROP003",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0042",
+    "asset_name": "Asset 0042",
+    "property_id": "PROP003",
+    "asset_type": "Security System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0043",
+    "asset_name": "Asset 0043",
+    "property_id": "PROP003",
+    "asset_type": "Elevator",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0044",
+    "asset_name": "Asset 0044",
+    "property_id": "PROP003",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0045",
+    "asset_name": "Asset 0045",
+    "property_id": "PROP003",
+    "asset_type": "Generator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0046",
+    "asset_name": "Asset 0046",
+    "property_id": "PROP003",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0047",
+    "asset_name": "Asset 0047",
+    "property_id": "PROP003",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0048",
+    "asset_name": "Asset 0048",
+    "property_id": "PROP003",
+    "asset_type": "Elevator",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0049",
+    "asset_name": "Asset 0049",
+    "property_id": "PROP003",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0050",
+    "asset_name": "Asset 0050",
+    "property_id": "PROP003",
+    "asset_type": "Generator",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0051",
+    "asset_name": "Asset 0051",
+    "property_id": "PROP003",
+    "asset_type": "Security System",
+    "installation_year": 2016,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0052",
+    "asset_name": "Asset 0052",
+    "property_id": "PROP003",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0053",
+    "asset_name": "Asset 0053",
+    "property_id": "PROP003",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0054",
+    "asset_name": "Asset 0054",
+    "property_id": "PROP003",
+    "asset_type": "Security System",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0055",
+    "asset_name": "Asset 0055",
+    "property_id": "PROP003",
+    "asset_type": "Security System",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0056",
+    "asset_name": "Asset 0056",
+    "property_id": "PROP003",
+    "asset_type": "Generator",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0057",
+    "asset_name": "Asset 0057",
+    "property_id": "PROP003",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0058",
+    "asset_name": "Asset 0058",
+    "property_id": "PROP003",
+    "asset_type": "Security System",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0059",
+    "asset_name": "Asset 0059",
+    "property_id": "PROP003",
+    "asset_type": "Elevator",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0060",
+    "asset_name": "Asset 0060",
+    "property_id": "PROP003",
+    "asset_type": "Elevator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0061",
+    "asset_name": "Asset 0061",
+    "property_id": "PROP004",
+    "asset_type": "Generator",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0062",
+    "asset_name": "Asset 0062",
+    "property_id": "PROP004",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0063",
+    "asset_name": "Asset 0063",
+    "property_id": "PROP004",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0064",
+    "asset_name": "Asset 0064",
+    "property_id": "PROP004",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0065",
+    "asset_name": "Asset 0065",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0066",
+    "asset_name": "Asset 0066",
+    "property_id": "PROP004",
+    "asset_type": "Elevator",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0067",
+    "asset_name": "Asset 0067",
+    "property_id": "PROP004",
+    "asset_type": "Elevator",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0068",
+    "asset_name": "Asset 0068",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0069",
+    "asset_name": "Asset 0069",
+    "property_id": "PROP004",
+    "asset_type": "Elevator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0070",
+    "asset_name": "Asset 0070",
+    "property_id": "PROP004",
+    "asset_type": "Water Pump",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0071",
+    "asset_name": "Asset 0071",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0072",
+    "asset_name": "Asset 0072",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0073",
+    "asset_name": "Asset 0073",
+    "property_id": "PROP004",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0074",
+    "asset_name": "Asset 0074",
+    "property_id": "PROP004",
+    "asset_type": "Elevator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0075",
+    "asset_name": "Asset 0075",
+    "property_id": "PROP004",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0076",
+    "asset_name": "Asset 0076",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0077",
+    "asset_name": "Asset 0077",
+    "property_id": "PROP004",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0078",
+    "asset_name": "Asset 0078",
+    "property_id": "PROP004",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0079",
+    "asset_name": "Asset 0079",
+    "property_id": "PROP004",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0080",
+    "asset_name": "Asset 0080",
+    "property_id": "PROP004",
+    "asset_type": "Security System",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0081",
+    "asset_name": "Asset 0081",
+    "property_id": "PROP005",
+    "asset_type": "Elevator",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0082",
+    "asset_name": "Asset 0082",
+    "property_id": "PROP005",
+    "asset_type": "Water Pump",
+    "installation_year": 2011,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0083",
+    "asset_name": "Asset 0083",
+    "property_id": "PROP005",
+    "asset_type": "Water Pump",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0084",
+    "asset_name": "Asset 0084",
+    "property_id": "PROP005",
+    "asset_type": "Lighting System",
+    "installation_year": 2021,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0085",
+    "asset_name": "Asset 0085",
+    "property_id": "PROP005",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0086",
+    "asset_name": "Asset 0086",
+    "property_id": "PROP005",
+    "asset_type": "Generator",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0087",
+    "asset_name": "Asset 0087",
+    "property_id": "PROP005",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0088",
+    "asset_name": "Asset 0088",
+    "property_id": "PROP005",
+    "asset_type": "Generator",
+    "installation_year": 2015,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0089",
+    "asset_name": "Asset 0089",
+    "property_id": "PROP005",
+    "asset_type": "Water Pump",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0090",
+    "asset_name": "Asset 0090",
+    "property_id": "PROP005",
+    "asset_type": "Fire Protection",
+    "installation_year": 2023,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0091",
+    "asset_name": "Asset 0091",
+    "property_id": "PROP005",
+    "asset_type": "Generator",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0092",
+    "asset_name": "Asset 0092",
+    "property_id": "PROP005",
+    "asset_type": "Elevator",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0093",
+    "asset_name": "Asset 0093",
+    "property_id": "PROP005",
+    "asset_type": "Security System",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0094",
+    "asset_name": "Asset 0094",
+    "property_id": "PROP005",
+    "asset_type": "Security System",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0095",
+    "asset_name": "Asset 0095",
+    "property_id": "PROP005",
+    "asset_type": "Generator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0096",
+    "asset_name": "Asset 0096",
+    "property_id": "PROP005",
+    "asset_type": "Generator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0097",
+    "asset_name": "Asset 0097",
+    "property_id": "PROP005",
+    "asset_type": "Elevator",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0098",
+    "asset_name": "Asset 0098",
+    "property_id": "PROP005",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0099",
+    "asset_name": "Asset 0099",
+    "property_id": "PROP005",
+    "asset_type": "Elevator",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0100",
+    "asset_name": "Asset 0100",
+    "property_id": "PROP005",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0101",
+    "asset_name": "Asset 0101",
+    "property_id": "PROP006",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2021,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0102",
+    "asset_name": "Asset 0102",
+    "property_id": "PROP006",
+    "asset_type": "Fire Protection",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0103",
+    "asset_name": "Asset 0103",
+    "property_id": "PROP006",
+    "asset_type": "Elevator",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0104",
+    "asset_name": "Asset 0104",
+    "property_id": "PROP006",
+    "asset_type": "Generator",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0105",
+    "asset_name": "Asset 0105",
+    "property_id": "PROP006",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0106",
+    "asset_name": "Asset 0106",
+    "property_id": "PROP006",
+    "asset_type": "Generator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0107",
+    "asset_name": "Asset 0107",
+    "property_id": "PROP006",
+    "asset_type": "Fire Protection",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0108",
+    "asset_name": "Asset 0108",
+    "property_id": "PROP006",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0109",
+    "asset_name": "Asset 0109",
+    "property_id": "PROP006",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0110",
+    "asset_name": "Asset 0110",
+    "property_id": "PROP006",
+    "asset_type": "Lighting System",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0111",
+    "asset_name": "Asset 0111",
+    "property_id": "PROP006",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0112",
+    "asset_name": "Asset 0112",
+    "property_id": "PROP006",
+    "asset_type": "Lighting System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0113",
+    "asset_name": "Asset 0113",
+    "property_id": "PROP006",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0114",
+    "asset_name": "Asset 0114",
+    "property_id": "PROP006",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0115",
+    "asset_name": "Asset 0115",
+    "property_id": "PROP006",
+    "asset_type": "Security System",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0116",
+    "asset_name": "Asset 0116",
+    "property_id": "PROP006",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0117",
+    "asset_name": "Asset 0117",
+    "property_id": "PROP006",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0118",
+    "asset_name": "Asset 0118",
+    "property_id": "PROP006",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0119",
+    "asset_name": "Asset 0119",
+    "property_id": "PROP006",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0120",
+    "asset_name": "Asset 0120",
+    "property_id": "PROP006",
+    "asset_type": "Generator",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0121",
+    "asset_name": "Asset 0121",
+    "property_id": "PROP007",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0122",
+    "asset_name": "Asset 0122",
+    "property_id": "PROP007",
+    "asset_type": "Generator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0123",
+    "asset_name": "Asset 0123",
+    "property_id": "PROP007",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0124",
+    "asset_name": "Asset 0124",
+    "property_id": "PROP007",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0125",
+    "asset_name": "Asset 0125",
+    "property_id": "PROP007",
+    "asset_type": "Generator",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0126",
+    "asset_name": "Asset 0126",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0127",
+    "asset_name": "Asset 0127",
+    "property_id": "PROP007",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0128",
+    "asset_name": "Asset 0128",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2020,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0129",
+    "asset_name": "Asset 0129",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2023,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0130",
+    "asset_name": "Asset 0130",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0131",
+    "asset_name": "Asset 0131",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0132",
+    "asset_name": "Asset 0132",
+    "property_id": "PROP007",
+    "asset_type": "Generator",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0133",
+    "asset_name": "Asset 0133",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0134",
+    "asset_name": "Asset 0134",
+    "property_id": "PROP007",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0135",
+    "asset_name": "Asset 0135",
+    "property_id": "PROP007",
+    "asset_type": "Fire Protection",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0136",
+    "asset_name": "Asset 0136",
+    "property_id": "PROP007",
+    "asset_type": "Elevator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0137",
+    "asset_name": "Asset 0137",
+    "property_id": "PROP007",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0138",
+    "asset_name": "Asset 0138",
+    "property_id": "PROP007",
+    "asset_type": "Elevator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0139",
+    "asset_name": "Asset 0139",
+    "property_id": "PROP007",
+    "asset_type": "Security System",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0140",
+    "asset_name": "Asset 0140",
+    "property_id": "PROP007",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0141",
+    "asset_name": "Asset 0141",
+    "property_id": "PROP008",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0142",
+    "asset_name": "Asset 0142",
+    "property_id": "PROP008",
+    "asset_type": "Fire Protection",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0143",
+    "asset_name": "Asset 0143",
+    "property_id": "PROP008",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0144",
+    "asset_name": "Asset 0144",
+    "property_id": "PROP008",
+    "asset_type": "Lighting System",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0145",
+    "asset_name": "Asset 0145",
+    "property_id": "PROP008",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0146",
+    "asset_name": "Asset 0146",
+    "property_id": "PROP008",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0147",
+    "asset_name": "Asset 0147",
+    "property_id": "PROP008",
+    "asset_type": "Water Pump",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0148",
+    "asset_name": "Asset 0148",
+    "property_id": "PROP008",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0149",
+    "asset_name": "Asset 0149",
+    "property_id": "PROP008",
+    "asset_type": "Water Pump",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0150",
+    "asset_name": "Asset 0150",
+    "property_id": "PROP008",
+    "asset_type": "Lighting System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0151",
+    "asset_name": "Asset 0151",
+    "property_id": "PROP008",
+    "asset_type": "Security System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0152",
+    "asset_name": "Asset 0152",
+    "property_id": "PROP008",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0153",
+    "asset_name": "Asset 0153",
+    "property_id": "PROP008",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0154",
+    "asset_name": "Asset 0154",
+    "property_id": "PROP008",
+    "asset_type": "Security System",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0155",
+    "asset_name": "Asset 0155",
+    "property_id": "PROP008",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0156",
+    "asset_name": "Asset 0156",
+    "property_id": "PROP008",
+    "asset_type": "Elevator",
+    "installation_year": 2011,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0157",
+    "asset_name": "Asset 0157",
+    "property_id": "PROP008",
+    "asset_type": "Generator",
+    "installation_year": 2016,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0158",
+    "asset_name": "Asset 0158",
+    "property_id": "PROP008",
+    "asset_type": "Water Pump",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0159",
+    "asset_name": "Asset 0159",
+    "property_id": "PROP008",
+    "asset_type": "Elevator",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0160",
+    "asset_name": "Asset 0160",
+    "property_id": "PROP008",
+    "asset_type": "Lighting System",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0161",
+    "asset_name": "Asset 0161",
+    "property_id": "PROP009",
+    "asset_type": "Elevator",
+    "installation_year": 2015,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0162",
+    "asset_name": "Asset 0162",
+    "property_id": "PROP009",
+    "asset_type": "Elevator",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0163",
+    "asset_name": "Asset 0163",
+    "property_id": "PROP009",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0164",
+    "asset_name": "Asset 0164",
+    "property_id": "PROP009",
+    "asset_type": "Generator",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0165",
+    "asset_name": "Asset 0165",
+    "property_id": "PROP009",
+    "asset_type": "Generator",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0166",
+    "asset_name": "Asset 0166",
+    "property_id": "PROP009",
+    "asset_type": "Lighting System",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0167",
+    "asset_name": "Asset 0167",
+    "property_id": "PROP009",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0168",
+    "asset_name": "Asset 0168",
+    "property_id": "PROP009",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0169",
+    "asset_name": "Asset 0169",
+    "property_id": "PROP009",
+    "asset_type": "Fire Protection",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0170",
+    "asset_name": "Asset 0170",
+    "property_id": "PROP009",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0171",
+    "asset_name": "Asset 0171",
+    "property_id": "PROP009",
+    "asset_type": "Fire Protection",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0172",
+    "asset_name": "Asset 0172",
+    "property_id": "PROP009",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0173",
+    "asset_name": "Asset 0173",
+    "property_id": "PROP009",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0174",
+    "asset_name": "Asset 0174",
+    "property_id": "PROP009",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0175",
+    "asset_name": "Asset 0175",
+    "property_id": "PROP009",
+    "asset_type": "Elevator",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0176",
+    "asset_name": "Asset 0176",
+    "property_id": "PROP009",
+    "asset_type": "Generator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0177",
+    "asset_name": "Asset 0177",
+    "property_id": "PROP009",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0178",
+    "asset_name": "Asset 0178",
+    "property_id": "PROP009",
+    "asset_type": "Fire Protection",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0179",
+    "asset_name": "Asset 0179",
+    "property_id": "PROP009",
+    "asset_type": "Fire Protection",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0180",
+    "asset_name": "Asset 0180",
+    "property_id": "PROP009",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0181",
+    "asset_name": "Asset 0181",
+    "property_id": "PROP010",
+    "asset_type": "Generator",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0182",
+    "asset_name": "Asset 0182",
+    "property_id": "PROP010",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0183",
+    "asset_name": "Asset 0183",
+    "property_id": "PROP010",
+    "asset_type": "Generator",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0184",
+    "asset_name": "Asset 0184",
+    "property_id": "PROP010",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0185",
+    "asset_name": "Asset 0185",
+    "property_id": "PROP010",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0186",
+    "asset_name": "Asset 0186",
+    "property_id": "PROP010",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0187",
+    "asset_name": "Asset 0187",
+    "property_id": "PROP010",
+    "asset_type": "Fire Protection",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0188",
+    "asset_name": "Asset 0188",
+    "property_id": "PROP010",
+    "asset_type": "Fire Protection",
+    "installation_year": 2023,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0189",
+    "asset_name": "Asset 0189",
+    "property_id": "PROP010",
+    "asset_type": "Fire Protection",
+    "installation_year": 2021,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0190",
+    "asset_name": "Asset 0190",
+    "property_id": "PROP010",
+    "asset_type": "Lighting System",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0191",
+    "asset_name": "Asset 0191",
+    "property_id": "PROP010",
+    "asset_type": "Elevator",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0192",
+    "asset_name": "Asset 0192",
+    "property_id": "PROP010",
+    "asset_type": "Water Pump",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0193",
+    "asset_name": "Asset 0193",
+    "property_id": "PROP010",
+    "asset_type": "Security System",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0194",
+    "asset_name": "Asset 0194",
+    "property_id": "PROP010",
+    "asset_type": "Lighting System",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0195",
+    "asset_name": "Asset 0195",
+    "property_id": "PROP010",
+    "asset_type": "Lighting System",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0196",
+    "asset_name": "Asset 0196",
+    "property_id": "PROP010",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0197",
+    "asset_name": "Asset 0197",
+    "property_id": "PROP010",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0198",
+    "asset_name": "Asset 0198",
+    "property_id": "PROP010",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0199",
+    "asset_name": "Asset 0199",
+    "property_id": "PROP010",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0200",
+    "asset_name": "Asset 0200",
+    "property_id": "PROP010",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0201",
+    "asset_name": "Asset 0201",
+    "property_id": "PROP011",
+    "asset_type": "Security System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0202",
+    "asset_name": "Asset 0202",
+    "property_id": "PROP011",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0203",
+    "asset_name": "Asset 0203",
+    "property_id": "PROP011",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0204",
+    "asset_name": "Asset 0204",
+    "property_id": "PROP011",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0205",
+    "asset_name": "Asset 0205",
+    "property_id": "PROP011",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0206",
+    "asset_name": "Asset 0206",
+    "property_id": "PROP011",
+    "asset_type": "Lighting System",
+    "installation_year": 2012,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0207",
+    "asset_name": "Asset 0207",
+    "property_id": "PROP011",
+    "asset_type": "Elevator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0208",
+    "asset_name": "Asset 0208",
+    "property_id": "PROP011",
+    "asset_type": "Generator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0209",
+    "asset_name": "Asset 0209",
+    "property_id": "PROP011",
+    "asset_type": "Security System",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0210",
+    "asset_name": "Asset 0210",
+    "property_id": "PROP011",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0211",
+    "asset_name": "Asset 0211",
+    "property_id": "PROP011",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0212",
+    "asset_name": "Asset 0212",
+    "property_id": "PROP011",
+    "asset_type": "Generator",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0213",
+    "asset_name": "Asset 0213",
+    "property_id": "PROP011",
+    "asset_type": "Elevator",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0214",
+    "asset_name": "Asset 0214",
+    "property_id": "PROP011",
+    "asset_type": "Elevator",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0215",
+    "asset_name": "Asset 0215",
+    "property_id": "PROP011",
+    "asset_type": "Security System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0216",
+    "asset_name": "Asset 0216",
+    "property_id": "PROP011",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0217",
+    "asset_name": "Asset 0217",
+    "property_id": "PROP011",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0218",
+    "asset_name": "Asset 0218",
+    "property_id": "PROP011",
+    "asset_type": "Lighting System",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0219",
+    "asset_name": "Asset 0219",
+    "property_id": "PROP011",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0220",
+    "asset_name": "Asset 0220",
+    "property_id": "PROP011",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0221",
+    "asset_name": "Asset 0221",
+    "property_id": "PROP012",
+    "asset_type": "Lighting System",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0222",
+    "asset_name": "Asset 0222",
+    "property_id": "PROP012",
+    "asset_type": "Security System",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0223",
+    "asset_name": "Asset 0223",
+    "property_id": "PROP012",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0224",
+    "asset_name": "Asset 0224",
+    "property_id": "PROP012",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2023,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0225",
+    "asset_name": "Asset 0225",
+    "property_id": "PROP012",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0226",
+    "asset_name": "Asset 0226",
+    "property_id": "PROP012",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0227",
+    "asset_name": "Asset 0227",
+    "property_id": "PROP012",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0228",
+    "asset_name": "Asset 0228",
+    "property_id": "PROP012",
+    "asset_type": "Security System",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0229",
+    "asset_name": "Asset 0229",
+    "property_id": "PROP012",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2025,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0230",
+    "asset_name": "Asset 0230",
+    "property_id": "PROP012",
+    "asset_type": "Security System",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0231",
+    "asset_name": "Asset 0231",
+    "property_id": "PROP012",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0232",
+    "asset_name": "Asset 0232",
+    "property_id": "PROP012",
+    "asset_type": "Fire Protection",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0233",
+    "asset_name": "Asset 0233",
+    "property_id": "PROP012",
+    "asset_type": "Lighting System",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0234",
+    "asset_name": "Asset 0234",
+    "property_id": "PROP012",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0235",
+    "asset_name": "Asset 0235",
+    "property_id": "PROP012",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0236",
+    "asset_name": "Asset 0236",
+    "property_id": "PROP012",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0237",
+    "asset_name": "Asset 0237",
+    "property_id": "PROP012",
+    "asset_type": "Security System",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0238",
+    "asset_name": "Asset 0238",
+    "property_id": "PROP012",
+    "asset_type": "Fire Protection",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0239",
+    "asset_name": "Asset 0239",
+    "property_id": "PROP012",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0240",
+    "asset_name": "Asset 0240",
+    "property_id": "PROP012",
+    "asset_type": "Water Pump",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0241",
+    "asset_name": "Asset 0241",
+    "property_id": "PROP013",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0242",
+    "asset_name": "Asset 0242",
+    "property_id": "PROP013",
+    "asset_type": "Generator",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0243",
+    "asset_name": "Asset 0243",
+    "property_id": "PROP013",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0244",
+    "asset_name": "Asset 0244",
+    "property_id": "PROP013",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0245",
+    "asset_name": "Asset 0245",
+    "property_id": "PROP013",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0246",
+    "asset_name": "Asset 0246",
+    "property_id": "PROP013",
+    "asset_type": "Lighting System",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0247",
+    "asset_name": "Asset 0247",
+    "property_id": "PROP013",
+    "asset_type": "Security System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0248",
+    "asset_name": "Asset 0248",
+    "property_id": "PROP013",
+    "asset_type": "Water Pump",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0249",
+    "asset_name": "Asset 0249",
+    "property_id": "PROP013",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0250",
+    "asset_name": "Asset 0250",
+    "property_id": "PROP013",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0251",
+    "asset_name": "Asset 0251",
+    "property_id": "PROP013",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0252",
+    "asset_name": "Asset 0252",
+    "property_id": "PROP013",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0253",
+    "asset_name": "Asset 0253",
+    "property_id": "PROP013",
+    "asset_type": "Security System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0254",
+    "asset_name": "Asset 0254",
+    "property_id": "PROP013",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0255",
+    "asset_name": "Asset 0255",
+    "property_id": "PROP013",
+    "asset_type": "Generator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0256",
+    "asset_name": "Asset 0256",
+    "property_id": "PROP013",
+    "asset_type": "Generator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0257",
+    "asset_name": "Asset 0257",
+    "property_id": "PROP013",
+    "asset_type": "Security System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0258",
+    "asset_name": "Asset 0258",
+    "property_id": "PROP013",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0259",
+    "asset_name": "Asset 0259",
+    "property_id": "PROP013",
+    "asset_type": "Water Pump",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0260",
+    "asset_name": "Asset 0260",
+    "property_id": "PROP013",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0261",
+    "asset_name": "Asset 0261",
+    "property_id": "PROP014",
+    "asset_type": "Security System",
+    "installation_year": 2010,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0262",
+    "asset_name": "Asset 0262",
+    "property_id": "PROP014",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0263",
+    "asset_name": "Asset 0263",
+    "property_id": "PROP014",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0264",
+    "asset_name": "Asset 0264",
+    "property_id": "PROP014",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0265",
+    "asset_name": "Asset 0265",
+    "property_id": "PROP014",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0266",
+    "asset_name": "Asset 0266",
+    "property_id": "PROP014",
+    "asset_type": "Security System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0267",
+    "asset_name": "Asset 0267",
+    "property_id": "PROP014",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0268",
+    "asset_name": "Asset 0268",
+    "property_id": "PROP014",
+    "asset_type": "Elevator",
+    "installation_year": 2023,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0269",
+    "asset_name": "Asset 0269",
+    "property_id": "PROP014",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0270",
+    "asset_name": "Asset 0270",
+    "property_id": "PROP014",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0271",
+    "asset_name": "Asset 0271",
+    "property_id": "PROP014",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0272",
+    "asset_name": "Asset 0272",
+    "property_id": "PROP014",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0273",
+    "asset_name": "Asset 0273",
+    "property_id": "PROP014",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0274",
+    "asset_name": "Asset 0274",
+    "property_id": "PROP014",
+    "asset_type": "Elevator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0275",
+    "asset_name": "Asset 0275",
+    "property_id": "PROP014",
+    "asset_type": "Generator",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0276",
+    "asset_name": "Asset 0276",
+    "property_id": "PROP014",
+    "asset_type": "Water Pump",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0277",
+    "asset_name": "Asset 0277",
+    "property_id": "PROP014",
+    "asset_type": "Lighting System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0278",
+    "asset_name": "Asset 0278",
+    "property_id": "PROP014",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0279",
+    "asset_name": "Asset 0279",
+    "property_id": "PROP014",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0280",
+    "asset_name": "Asset 0280",
+    "property_id": "PROP014",
+    "asset_type": "Fire Protection",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0281",
+    "asset_name": "Asset 0281",
+    "property_id": "PROP015",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0282",
+    "asset_name": "Asset 0282",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2016,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0283",
+    "asset_name": "Asset 0283",
+    "property_id": "PROP015",
+    "asset_type": "Security System",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0284",
+    "asset_name": "Asset 0284",
+    "property_id": "PROP015",
+    "asset_type": "Fire Protection",
+    "installation_year": 2019,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0285",
+    "asset_name": "Asset 0285",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0286",
+    "asset_name": "Asset 0286",
+    "property_id": "PROP015",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0287",
+    "asset_name": "Asset 0287",
+    "property_id": "PROP015",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0288",
+    "asset_name": "Asset 0288",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0289",
+    "asset_name": "Asset 0289",
+    "property_id": "PROP015",
+    "asset_type": "Fire Protection",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0290",
+    "asset_name": "Asset 0290",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0291",
+    "asset_name": "Asset 0291",
+    "property_id": "PROP015",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0292",
+    "asset_name": "Asset 0292",
+    "property_id": "PROP015",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0293",
+    "asset_name": "Asset 0293",
+    "property_id": "PROP015",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0294",
+    "asset_name": "Asset 0294",
+    "property_id": "PROP015",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0295",
+    "asset_name": "Asset 0295",
+    "property_id": "PROP015",
+    "asset_type": "Fire Protection",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0296",
+    "asset_name": "Asset 0296",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0297",
+    "asset_name": "Asset 0297",
+    "property_id": "PROP015",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0298",
+    "asset_name": "Asset 0298",
+    "property_id": "PROP015",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0299",
+    "asset_name": "Asset 0299",
+    "property_id": "PROP015",
+    "asset_type": "Generator",
+    "installation_year": 2022,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0300",
+    "asset_name": "Asset 0300",
+    "property_id": "PROP015",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0301",
+    "asset_name": "Asset 0301",
+    "property_id": "PROP016",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0302",
+    "asset_name": "Asset 0302",
+    "property_id": "PROP016",
+    "asset_type": "Security System",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0303",
+    "asset_name": "Asset 0303",
+    "property_id": "PROP016",
+    "asset_type": "Lighting System",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0304",
+    "asset_name": "Asset 0304",
+    "property_id": "PROP016",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0305",
+    "asset_name": "Asset 0305",
+    "property_id": "PROP016",
+    "asset_type": "Security System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0306",
+    "asset_name": "Asset 0306",
+    "property_id": "PROP016",
+    "asset_type": "Fire Protection",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0307",
+    "asset_name": "Asset 0307",
+    "property_id": "PROP016",
+    "asset_type": "Security System",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0308",
+    "asset_name": "Asset 0308",
+    "property_id": "PROP016",
+    "asset_type": "Elevator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0309",
+    "asset_name": "Asset 0309",
+    "property_id": "PROP016",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0310",
+    "asset_name": "Asset 0310",
+    "property_id": "PROP016",
+    "asset_type": "Elevator",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0311",
+    "asset_name": "Asset 0311",
+    "property_id": "PROP016",
+    "asset_type": "Water Pump",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0312",
+    "asset_name": "Asset 0312",
+    "property_id": "PROP016",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0313",
+    "asset_name": "Asset 0313",
+    "property_id": "PROP016",
+    "asset_type": "Elevator",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0314",
+    "asset_name": "Asset 0314",
+    "property_id": "PROP016",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0315",
+    "asset_name": "Asset 0315",
+    "property_id": "PROP016",
+    "asset_type": "Generator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0316",
+    "asset_name": "Asset 0316",
+    "property_id": "PROP016",
+    "asset_type": "Generator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0317",
+    "asset_name": "Asset 0317",
+    "property_id": "PROP016",
+    "asset_type": "Fire Protection",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0318",
+    "asset_name": "Asset 0318",
+    "property_id": "PROP016",
+    "asset_type": "Lighting System",
+    "installation_year": 2016,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0319",
+    "asset_name": "Asset 0319",
+    "property_id": "PROP016",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0320",
+    "asset_name": "Asset 0320",
+    "property_id": "PROP016",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2011,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0321",
+    "asset_name": "Asset 0321",
+    "property_id": "PROP017",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0322",
+    "asset_name": "Asset 0322",
+    "property_id": "PROP017",
+    "asset_type": "Generator",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0323",
+    "asset_name": "Asset 0323",
+    "property_id": "PROP017",
+    "asset_type": "Generator",
+    "installation_year": 2016,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0324",
+    "asset_name": "Asset 0324",
+    "property_id": "PROP017",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0325",
+    "asset_name": "Asset 0325",
+    "property_id": "PROP017",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0326",
+    "asset_name": "Asset 0326",
+    "property_id": "PROP017",
+    "asset_type": "Water Pump",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0327",
+    "asset_name": "Asset 0327",
+    "property_id": "PROP017",
+    "asset_type": "Water Pump",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0328",
+    "asset_name": "Asset 0328",
+    "property_id": "PROP017",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0329",
+    "asset_name": "Asset 0329",
+    "property_id": "PROP017",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0330",
+    "asset_name": "Asset 0330",
+    "property_id": "PROP017",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0331",
+    "asset_name": "Asset 0331",
+    "property_id": "PROP017",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0332",
+    "asset_name": "Asset 0332",
+    "property_id": "PROP017",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0333",
+    "asset_name": "Asset 0333",
+    "property_id": "PROP017",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0334",
+    "asset_name": "Asset 0334",
+    "property_id": "PROP017",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0335",
+    "asset_name": "Asset 0335",
+    "property_id": "PROP017",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2011,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0336",
+    "asset_name": "Asset 0336",
+    "property_id": "PROP017",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0337",
+    "asset_name": "Asset 0337",
+    "property_id": "PROP017",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0338",
+    "asset_name": "Asset 0338",
+    "property_id": "PROP017",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0339",
+    "asset_name": "Asset 0339",
+    "property_id": "PROP017",
+    "asset_type": "Elevator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0340",
+    "asset_name": "Asset 0340",
+    "property_id": "PROP017",
+    "asset_type": "Fire Protection",
+    "installation_year": 2022,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0341",
+    "asset_name": "Asset 0341",
+    "property_id": "PROP018",
+    "asset_type": "Lighting System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0342",
+    "asset_name": "Asset 0342",
+    "property_id": "PROP018",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0343",
+    "asset_name": "Asset 0343",
+    "property_id": "PROP018",
+    "asset_type": "Elevator",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0344",
+    "asset_name": "Asset 0344",
+    "property_id": "PROP018",
+    "asset_type": "Generator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0345",
+    "asset_name": "Asset 0345",
+    "property_id": "PROP018",
+    "asset_type": "Security System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0346",
+    "asset_name": "Asset 0346",
+    "property_id": "PROP018",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0347",
+    "asset_name": "Asset 0347",
+    "property_id": "PROP018",
+    "asset_type": "Lighting System",
+    "installation_year": 2021,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0348",
+    "asset_name": "Asset 0348",
+    "property_id": "PROP018",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0349",
+    "asset_name": "Asset 0349",
+    "property_id": "PROP018",
+    "asset_type": "Elevator",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0350",
+    "asset_name": "Asset 0350",
+    "property_id": "PROP018",
+    "asset_type": "Fire Protection",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0351",
+    "asset_name": "Asset 0351",
+    "property_id": "PROP018",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0352",
+    "asset_name": "Asset 0352",
+    "property_id": "PROP018",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2011,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0353",
+    "asset_name": "Asset 0353",
+    "property_id": "PROP018",
+    "asset_type": "Lighting System",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0354",
+    "asset_name": "Asset 0354",
+    "property_id": "PROP018",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0355",
+    "asset_name": "Asset 0355",
+    "property_id": "PROP018",
+    "asset_type": "Generator",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0356",
+    "asset_name": "Asset 0356",
+    "property_id": "PROP018",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0357",
+    "asset_name": "Asset 0357",
+    "property_id": "PROP018",
+    "asset_type": "Generator",
+    "installation_year": 2023,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0358",
+    "asset_name": "Asset 0358",
+    "property_id": "PROP018",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0359",
+    "asset_name": "Asset 0359",
+    "property_id": "PROP018",
+    "asset_type": "Lighting System",
+    "installation_year": 2019,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0360",
+    "asset_name": "Asset 0360",
+    "property_id": "PROP018",
+    "asset_type": "Fire Protection",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0361",
+    "asset_name": "Asset 0361",
+    "property_id": "PROP019",
+    "asset_type": "Water Pump",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0362",
+    "asset_name": "Asset 0362",
+    "property_id": "PROP019",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0363",
+    "asset_name": "Asset 0363",
+    "property_id": "PROP019",
+    "asset_type": "Generator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0364",
+    "asset_name": "Asset 0364",
+    "property_id": "PROP019",
+    "asset_type": "Fire Protection",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0365",
+    "asset_name": "Asset 0365",
+    "property_id": "PROP019",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0366",
+    "asset_name": "Asset 0366",
+    "property_id": "PROP019",
+    "asset_type": "Water Pump",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0367",
+    "asset_name": "Asset 0367",
+    "property_id": "PROP019",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0368",
+    "asset_name": "Asset 0368",
+    "property_id": "PROP019",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0369",
+    "asset_name": "Asset 0369",
+    "property_id": "PROP019",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0370",
+    "asset_name": "Asset 0370",
+    "property_id": "PROP019",
+    "asset_type": "Elevator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0371",
+    "asset_name": "Asset 0371",
+    "property_id": "PROP019",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0372",
+    "asset_name": "Asset 0372",
+    "property_id": "PROP019",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0373",
+    "asset_name": "Asset 0373",
+    "property_id": "PROP019",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0374",
+    "asset_name": "Asset 0374",
+    "property_id": "PROP019",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0375",
+    "asset_name": "Asset 0375",
+    "property_id": "PROP019",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0376",
+    "asset_name": "Asset 0376",
+    "property_id": "PROP019",
+    "asset_type": "Security System",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0377",
+    "asset_name": "Asset 0377",
+    "property_id": "PROP019",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0378",
+    "asset_name": "Asset 0378",
+    "property_id": "PROP019",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0379",
+    "asset_name": "Asset 0379",
+    "property_id": "PROP019",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0380",
+    "asset_name": "Asset 0380",
+    "property_id": "PROP019",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0381",
+    "asset_name": "Asset 0381",
+    "property_id": "PROP020",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0382",
+    "asset_name": "Asset 0382",
+    "property_id": "PROP020",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2010,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0383",
+    "asset_name": "Asset 0383",
+    "property_id": "PROP020",
+    "asset_type": "Water Pump",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0384",
+    "asset_name": "Asset 0384",
+    "property_id": "PROP020",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0385",
+    "asset_name": "Asset 0385",
+    "property_id": "PROP020",
+    "asset_type": "Elevator",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0386",
+    "asset_name": "Asset 0386",
+    "property_id": "PROP020",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0387",
+    "asset_name": "Asset 0387",
+    "property_id": "PROP020",
+    "asset_type": "Lighting System",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0388",
+    "asset_name": "Asset 0388",
+    "property_id": "PROP020",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0389",
+    "asset_name": "Asset 0389",
+    "property_id": "PROP020",
+    "asset_type": "Elevator",
+    "installation_year": 2016,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0390",
+    "asset_name": "Asset 0390",
+    "property_id": "PROP020",
+    "asset_type": "Fire Protection",
+    "installation_year": 2021,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0391",
+    "asset_name": "Asset 0391",
+    "property_id": "PROP020",
+    "asset_type": "Water Pump",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0392",
+    "asset_name": "Asset 0392",
+    "property_id": "PROP020",
+    "asset_type": "Lighting System",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0393",
+    "asset_name": "Asset 0393",
+    "property_id": "PROP020",
+    "asset_type": "Water Pump",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0394",
+    "asset_name": "Asset 0394",
+    "property_id": "PROP020",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0395",
+    "asset_name": "Asset 0395",
+    "property_id": "PROP020",
+    "asset_type": "Security System",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0396",
+    "asset_name": "Asset 0396",
+    "property_id": "PROP020",
+    "asset_type": "Fire Protection",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0397",
+    "asset_name": "Asset 0397",
+    "property_id": "PROP020",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0398",
+    "asset_name": "Asset 0398",
+    "property_id": "PROP020",
+    "asset_type": "Lighting System",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0399",
+    "asset_name": "Asset 0399",
+    "property_id": "PROP020",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0400",
+    "asset_name": "Asset 0400",
+    "property_id": "PROP020",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0401",
+    "asset_name": "Asset 0401",
+    "property_id": "PROP021",
+    "asset_type": "Lighting System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0402",
+    "asset_name": "Asset 0402",
+    "property_id": "PROP021",
+    "asset_type": "Elevator",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0403",
+    "asset_name": "Asset 0403",
+    "property_id": "PROP021",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0404",
+    "asset_name": "Asset 0404",
+    "property_id": "PROP021",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0405",
+    "asset_name": "Asset 0405",
+    "property_id": "PROP021",
+    "asset_type": "Water Pump",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0406",
+    "asset_name": "Asset 0406",
+    "property_id": "PROP021",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0407",
+    "asset_name": "Asset 0407",
+    "property_id": "PROP021",
+    "asset_type": "Water Pump",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0408",
+    "asset_name": "Asset 0408",
+    "property_id": "PROP021",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0409",
+    "asset_name": "Asset 0409",
+    "property_id": "PROP021",
+    "asset_type": "Water Pump",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0410",
+    "asset_name": "Asset 0410",
+    "property_id": "PROP021",
+    "asset_type": "Lighting System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0411",
+    "asset_name": "Asset 0411",
+    "property_id": "PROP021",
+    "asset_type": "Fire Protection",
+    "installation_year": 2011,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0412",
+    "asset_name": "Asset 0412",
+    "property_id": "PROP021",
+    "asset_type": "Fire Protection",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0413",
+    "asset_name": "Asset 0413",
+    "property_id": "PROP021",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0414",
+    "asset_name": "Asset 0414",
+    "property_id": "PROP021",
+    "asset_type": "Water Pump",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0415",
+    "asset_name": "Asset 0415",
+    "property_id": "PROP021",
+    "asset_type": "Water Pump",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0416",
+    "asset_name": "Asset 0416",
+    "property_id": "PROP021",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0417",
+    "asset_name": "Asset 0417",
+    "property_id": "PROP021",
+    "asset_type": "Elevator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0418",
+    "asset_name": "Asset 0418",
+    "property_id": "PROP021",
+    "asset_type": "Fire Protection",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0419",
+    "asset_name": "Asset 0419",
+    "property_id": "PROP021",
+    "asset_type": "Elevator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0420",
+    "asset_name": "Asset 0420",
+    "property_id": "PROP021",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0421",
+    "asset_name": "Asset 0421",
+    "property_id": "PROP022",
+    "asset_type": "Generator",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0422",
+    "asset_name": "Asset 0422",
+    "property_id": "PROP022",
+    "asset_type": "Security System",
+    "installation_year": 2016,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0423",
+    "asset_name": "Asset 0423",
+    "property_id": "PROP022",
+    "asset_type": "Water Pump",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0424",
+    "asset_name": "Asset 0424",
+    "property_id": "PROP022",
+    "asset_type": "Elevator",
+    "installation_year": 2011,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0425",
+    "asset_name": "Asset 0425",
+    "property_id": "PROP022",
+    "asset_type": "Water Pump",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0426",
+    "asset_name": "Asset 0426",
+    "property_id": "PROP022",
+    "asset_type": "Water Pump",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0427",
+    "asset_name": "Asset 0427",
+    "property_id": "PROP022",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0428",
+    "asset_name": "Asset 0428",
+    "property_id": "PROP022",
+    "asset_type": "Generator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0429",
+    "asset_name": "Asset 0429",
+    "property_id": "PROP022",
+    "asset_type": "Security System",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0430",
+    "asset_name": "Asset 0430",
+    "property_id": "PROP022",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0431",
+    "asset_name": "Asset 0431",
+    "property_id": "PROP022",
+    "asset_type": "Generator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0432",
+    "asset_name": "Asset 0432",
+    "property_id": "PROP022",
+    "asset_type": "Security System",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0433",
+    "asset_name": "Asset 0433",
+    "property_id": "PROP022",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2023,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0434",
+    "asset_name": "Asset 0434",
+    "property_id": "PROP022",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0435",
+    "asset_name": "Asset 0435",
+    "property_id": "PROP022",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2025,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0436",
+    "asset_name": "Asset 0436",
+    "property_id": "PROP022",
+    "asset_type": "Elevator",
+    "installation_year": 2013,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0437",
+    "asset_name": "Asset 0437",
+    "property_id": "PROP022",
+    "asset_type": "Water Pump",
+    "installation_year": 2018,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0438",
+    "asset_name": "Asset 0438",
+    "property_id": "PROP022",
+    "asset_type": "Water Pump",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0439",
+    "asset_name": "Asset 0439",
+    "property_id": "PROP022",
+    "asset_type": "Generator",
+    "installation_year": 2024,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0440",
+    "asset_name": "Asset 0440",
+    "property_id": "PROP022",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0441",
+    "asset_name": "Asset 0441",
+    "property_id": "PROP023",
+    "asset_type": "Fire Protection",
+    "installation_year": 2017,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0442",
+    "asset_name": "Asset 0442",
+    "property_id": "PROP023",
+    "asset_type": "Elevator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0443",
+    "asset_name": "Asset 0443",
+    "property_id": "PROP023",
+    "asset_type": "Fire Protection",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0444",
+    "asset_name": "Asset 0444",
+    "property_id": "PROP023",
+    "asset_type": "Fire Protection",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0445",
+    "asset_name": "Asset 0445",
+    "property_id": "PROP023",
+    "asset_type": "Lighting System",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0446",
+    "asset_name": "Asset 0446",
+    "property_id": "PROP023",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0447",
+    "asset_name": "Asset 0447",
+    "property_id": "PROP023",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0448",
+    "asset_name": "Asset 0448",
+    "property_id": "PROP023",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0449",
+    "asset_name": "Asset 0449",
+    "property_id": "PROP023",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2013,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0450",
+    "asset_name": "Asset 0450",
+    "property_id": "PROP023",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0451",
+    "asset_name": "Asset 0451",
+    "property_id": "PROP023",
+    "asset_type": "Generator",
+    "installation_year": 2023,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0452",
+    "asset_name": "Asset 0452",
+    "property_id": "PROP023",
+    "asset_type": "Security System",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0453",
+    "asset_name": "Asset 0453",
+    "property_id": "PROP023",
+    "asset_type": "Security System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0454",
+    "asset_name": "Asset 0454",
+    "property_id": "PROP023",
+    "asset_type": "Generator",
+    "installation_year": 2014,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0455",
+    "asset_name": "Asset 0455",
+    "property_id": "PROP023",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0456",
+    "asset_name": "Asset 0456",
+    "property_id": "PROP023",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0457",
+    "asset_name": "Asset 0457",
+    "property_id": "PROP023",
+    "asset_type": "Elevator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0458",
+    "asset_name": "Asset 0458",
+    "property_id": "PROP023",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2022,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0459",
+    "asset_name": "Asset 0459",
+    "property_id": "PROP023",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2022,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0460",
+    "asset_name": "Asset 0460",
+    "property_id": "PROP023",
+    "asset_type": "Lighting System",
+    "installation_year": 2010,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0461",
+    "asset_name": "Asset 0461",
+    "property_id": "PROP024",
+    "asset_type": "Elevator",
+    "installation_year": 2021,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0462",
+    "asset_name": "Asset 0462",
+    "property_id": "PROP024",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0463",
+    "asset_name": "Asset 0463",
+    "property_id": "PROP024",
+    "asset_type": "Fire Protection",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0464",
+    "asset_name": "Asset 0464",
+    "property_id": "PROP024",
+    "asset_type": "Water Pump",
+    "installation_year": 2024,
+    "condition": "Poor"
+  },
+  {
+    "asset_id": "AST0465",
+    "asset_name": "Asset 0465",
+    "property_id": "PROP024",
+    "asset_type": "Security System",
+    "installation_year": 2015,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0466",
+    "asset_name": "Asset 0466",
+    "property_id": "PROP024",
+    "asset_type": "Elevator",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0467",
+    "asset_name": "Asset 0467",
+    "property_id": "PROP024",
+    "asset_type": "Generator",
+    "installation_year": 2011,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0468",
+    "asset_name": "Asset 0468",
+    "property_id": "PROP024",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2020,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0469",
+    "asset_name": "Asset 0469",
+    "property_id": "PROP024",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0470",
+    "asset_name": "Asset 0470",
+    "property_id": "PROP024",
+    "asset_type": "Generator",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0471",
+    "asset_name": "Asset 0471",
+    "property_id": "PROP024",
+    "asset_type": "Air Conditioning",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0472",
+    "asset_name": "Asset 0472",
+    "property_id": "PROP024",
+    "asset_type": "Fire Protection",
+    "installation_year": 2023,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0473",
+    "asset_name": "Asset 0473",
+    "property_id": "PROP024",
+    "asset_type": "Security System",
+    "installation_year": 2022,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0474",
+    "asset_name": "Asset 0474",
+    "property_id": "PROP024",
+    "asset_type": "Water Pump",
+    "installation_year": 2025,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0475",
+    "asset_name": "Asset 0475",
+    "property_id": "PROP024",
+    "asset_type": "Fire Protection",
+    "installation_year": 2018,
+    "condition": "Fair"
+  },
+  {
+    "asset_id": "AST0476",
+    "asset_name": "Asset 0476",
+    "property_id": "PROP024",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2012,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0477",
+    "asset_name": "Asset 0477",
+    "property_id": "PROP024",
+    "asset_type": "Water Pump",
+    "installation_year": 2019,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0478",
+    "asset_name": "Asset 0478",
+    "property_id": "PROP024",
+    "asset_type": "Elevator",
+    "installation_year": 2020,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0479",
+    "asset_name": "Asset 0479",
+    "property_id": "PROP024",
+    "asset_type": "Lighting System",
+    "installation_year": 2024,
+    "condition": "Good"
+  },
+  {
+    "asset_id": "AST0480",
+    "asset_name": "Asset 0480",
+    "property_id": "PROP024",
+    "asset_type": "Electrical Panel",
+    "installation_year": 2015,
+    "condition": "Good"
+  }
+]

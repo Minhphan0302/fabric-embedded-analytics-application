@@ -1,0 +1,82 @@
+[
+  {
+    "report_id": "RPT001",
+    "report_name": "Executive Overview",
+    "slug": "executive-overview",
+    "category": "Executive",
+    "description": "Portfolio-wide business performance.",
+    "display_order": 1,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT002",
+    "report_name": "Work Order Analytics",
+    "slug": "work-order-analytics",
+    "category": "Operations",
+    "description": "Work order performance and SLA monitoring.",
+    "display_order": 2,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT003",
+    "report_name": "Asset Performance",
+    "slug": "asset-performance",
+    "category": "Operations",
+    "description": "Asset condition and maintenance performance.",
+    "display_order": 3,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT004",
+    "report_name": "Preventive Maintenance",
+    "slug": "preventive-maintenance",
+    "category": "Operations",
+    "description": "Scheduled maintenance and compliance.",
+    "display_order": 4,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT005",
+    "report_name": "Financial Performance",
+    "slug": "financial-performance",
+    "category": "Finance",
+    "description": "Budget, expenditure and cost analysis.",
+    "display_order": 5,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT006",
+    "report_name": "Energy & Sustainability",
+    "slug": "energy-sustainability",
+    "category": "Operations",
+    "description": "Energy consumption and carbon emissions.",
+    "display_order": 6,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT007",
+    "report_name": "Vendor Performance",
+    "slug": "vendor-performance",
+    "category": "Vendor",
+    "description": "Vendor delivery and service performance.",
+    "display_order": 7,
+    "is_active": true,
+    "provider": "synthetic"
+  },
+  {
+    "report_id": "RPT008",
+    "report_name": "Service Quality",
+    "slug": "service-quality",
+    "category": "Customer Experience",
+    "description": "Customer satisfaction and feedback.",
+    "display_order": 8,
+    "is_active": true,
+    "provider": "synthetic"
+  }
+]

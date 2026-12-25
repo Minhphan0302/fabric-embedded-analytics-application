@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": "USR001",
+    "display_name": "Demo Administrator",
+    "email": "admin@example.com",
+    "role": "System Administrator",
+    "is_authorized": true,
+    "is_active": true
+  },
+  {
+    "user_id": "USR002",
+    "display_name": "Demo Executive",
+    "email": "executive@example.com",
+    "role": "Executive",
+    "is_authorized": true,
+    "is_active": true
+  },
+  {
+    "user_id": "USR003",
+    "display_name": "Demo Operations Manager",
+    "email": "operations@example.com",
+    "role": "Operations Manager",
+    "is_authorized": true,
+    "is_active": true
+  },
+  {
+    "user_id": "USR004",
+    "display_name": "Demo Finance Analyst",
+    "email": "finance@example.com",
+    "role": "Finance Analyst",
+    "is_authorized": true,
+    "is_active": true
+  },
+  {
+    "user_id": "USR005",
+    "display_name": "Demo Guest",
+    "email": "guest@example.com",
+    "role": "Unauthorized User",
+    "is_authorized": false,
+    "is_active": true
+  }
+]

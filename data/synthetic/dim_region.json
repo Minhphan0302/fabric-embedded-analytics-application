@@ -1,0 +1,18 @@
+[
+  {
+    "region_id": "REG001",
+    "region_name": "North"
+  },
+  {
+    "region_id": "REG002",
+    "region_name": "South"
+  },
+  {
+    "region_id": "REG003",
+    "region_name": "East"
+  },
+  {
+    "region_id": "REG004",
+    "region_name": "West"
+  }
+]

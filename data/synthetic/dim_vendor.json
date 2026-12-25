@@ -1,0 +1,122 @@
+[
+  {
+    "vendor_id": "VEN001",
+    "vendor_name": "Service Provider 01",
+    "specialization": "Cleaning",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN002",
+    "vendor_name": "Service Provider 02",
+    "specialization": "Security",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN003",
+    "vendor_name": "Service Provider 03",
+    "specialization": "HVAC",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN004",
+    "vendor_name": "Service Provider 04",
+    "specialization": "Mechanical",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN005",
+    "vendor_name": "Service Provider 05",
+    "specialization": "Electrical",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN006",
+    "vendor_name": "Service Provider 06",
+    "specialization": "HVAC",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN007",
+    "vendor_name": "Service Provider 07",
+    "specialization": "Cleaning",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN008",
+    "vendor_name": "Service Provider 08",
+    "specialization": "Mechanical",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN009",
+    "vendor_name": "Service Provider 09",
+    "specialization": "HVAC",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN010",
+    "vendor_name": "Service Provider 10",
+    "specialization": "Mechanical",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN011",
+    "vendor_name": "Service Provider 11",
+    "specialization": "General Maintenance",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN012",
+    "vendor_name": "Service Provider 12",
+    "specialization": "Cleaning",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN013",
+    "vendor_name": "Service Provider 13",
+    "specialization": "IT Infrastructure",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN014",
+    "vendor_name": "Service Provider 14",
+    "specialization": "Security",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN015",
+    "vendor_name": "Service Provider 15",
+    "specialization": "Plumbing",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN016",
+    "vendor_name": "Service Provider 16",
+    "specialization": "Security",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN017",
+    "vendor_name": "Service Provider 17",
+    "specialization": "Security",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN018",
+    "vendor_name": "Service Provider 18",
+    "specialization": "HVAC",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN019",
+    "vendor_name": "Service Provider 19",
+    "specialization": "Cleaning",
+    "contract_status": "Active"
+  },
+  {
+    "vendor_id": "VEN020",
+    "vendor_name": "Service Provider 20",
+    "specialization": "Mechanical",
+    "contract_status": "Active"
+  }
+]
