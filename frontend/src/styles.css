@@ -18,3 +18,106 @@
 
 /* Report-only navigation and synchronization dialog */
 .portal.collapsed{grid-template-columns:72px minmax(0,1fr)}.sidebar-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.sidebar-heading button{padding:4px 10px;font-size:20px}.portal.collapsed aside{padding:12px}.portal.collapsed nav button{text-align:center}.sync-header-button{background:#eaf1fb;color:#245c9f;border-color:#c9ddf5;font-weight:600;white-space:nowrap}.sync-dialog{width:min(1040px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding:24px;border:1px solid var(--border);border-radius:12px;color:#243247;background:#f3f5f8;box-shadow:0 24px 80px #24324740;overflow:auto}.sync-dialog::backdrop{background:#24324766}.sync-dialog .page-heading{margin:0;align-items:center}.sync-dialog .page-heading p{margin:0}.sync-dialog .ops-table{max-height:220px}.sync-dialog .ops-primary:hover:not(:disabled){background:#194779}.sync-dialog .ops-controls+p:empty{display:none}.sync-dialog .ops-grid section{padding:16px}@media(max-width:760px){.portal.collapsed{grid-template-columns:1fr}.identity{flex-wrap:wrap}.sync-dialog{padding:16px}.portal.collapsed nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+
+/* Microsoft Fabric branding */
+
+.brandmark.fabric-logo {
+    display: block;
+    background: transparent;
+    object-fit: contain;
+    border-radius: 0;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+}
+
+.welcome .brandmark.fabric-logo {
+    background: transparent;
+}
+
+.welcome .intro .fabric-logo {
+    width: 96px;
+    height: 96px;
+    margin-bottom: 24px;
+}
+
+.account-picker .fabric-logo {
+    width: 36px;
+    height: 36px;
+}
+
+.portal > header > strong {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    min-width: 0;
+}
+
+.welcome .intro h1 {
+    max-width: 680px;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+@media (max-width: 768px) {
+    .portal > header > strong {
+        font-size: 13px;
+    }
+
+    .welcome .intro h1 {
+        font-size: 30px;
+    }
+}
+
+/* Welcome page logo alignment */
+.welcome .intro .fabric-logo {
+    display: block;
+    width: 96px;
+    height: 96px;
+    object-fit: contain;
+    margin: 0 auto 24px;
+    align-self: center;
+}
+
+/* Report navigation icons */
+
+.portal aside nav button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+}
+
+.report-nav-icon {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    color: #64748b;
+}
+
+.report-nav-text {
+    min-width: 0;
+    line-height: 1.4;
+}
+
+.portal aside nav button[aria-current="page"]
+.report-nav-icon {
+    color: currentColor;
+}
+
+.portal aside nav button:hover .report-nav-icon {
+    color: currentColor;
+}
+
+.portal.collapsed aside nav button {
+    justify-content: center;
+    gap: 0;
+    padding-inline: 0;
+}
+
+.portal.collapsed .report-nav-icon {
+    width: 21px;
+    height: 21px;
+    flex-basis: 21px;
+}

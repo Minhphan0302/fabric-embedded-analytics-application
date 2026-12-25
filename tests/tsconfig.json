@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "rootDir": "../frontend/src/services",
+    "outDir": "./.compiled"
+  },
+  "include": [
+    "../frontend/src/services/types.ts",
+    "../frontend/src/services/contracts.ts",
+    "../frontend/src/services/environment.ts",
+    "../frontend/src/services/security.ts",
+    "../frontend/src/services/operations.ts"
+  ]
+}
