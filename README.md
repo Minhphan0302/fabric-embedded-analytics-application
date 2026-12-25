@@ -15,6 +15,30 @@
 
 ---
 
+<!-- LIVE-DEMO-START -->
+
+<p align="center">
+  <a href="https://github.com/Minhphan0302/fabric-embedded-analytics-application/actions/workflows/ci.yml">
+    <img src="https://github.com/Minhphan0302/fabric-embedded-analytics-application/actions/workflows/ci.yml/badge.svg?branch=main" alt="Continuous Integration">
+  </a>
+  <a href="https://github.com/Minhphan0302/fabric-embedded-analytics-application/actions/workflows/deploy.yml">
+    <img src="https://github.com/Minhphan0302/fabric-embedded-analytics-application/actions/workflows/deploy.yml/badge.svg?branch=main" alt="Deployment">
+  </a>
+  <img src="https://img.shields.io/badge/Tests-70%20passed-238636" alt="70 tests passed">
+</p>
+
+<p align="center">
+  <a href="https://minhphan0302.github.io/fabric-embedded-analytics-application/">
+    <img src="https://img.shields.io/badge/Launch%20Interactive%20Dashboard-008575?style=for-the-badge&amp;logo=microsoftfabric&amp;logoColor=white" alt="Launch Interactive Dashboard">
+  </a>
+</p>
+
+<p align="center">
+  <strong>8 Interactive Dashboards · 5 Demo Accounts · 39,572 Synthetic Records</strong>
+</p>
+
+<!-- LIVE-DEMO-END -->
+
 ## 🎯 Business Problem
 
 Enterprise reporting portals must do more than display dashboards. They must determine which users can enter the application, which reports they may access, how report sessions are renewed, and how permission changes are synchronized and audited.
@@ -114,6 +138,13 @@ Application data: 5 users, 8 reports, 69 access records, 3 sync-admin records, 9
 Two workflows are configured: [CI](.github/workflows/ci.yml) and [deployment](.github/workflows/deploy.yml). Deployment runs its own validation gate. Hosted execution has not yet been verified.
 
 ## 🌐 Interactive Demo — Report Access Management
+
+<!-- DEMO-LINK-START -->
+**Live Application:** [Open Interactive Dashboard](https://minhphan0302.github.io/fabric-embedded-analytics-application/)
+
+No installation or Microsoft account is required. Select a demo
+identity to explore the simulated report access permissions.
+<!-- DEMO-LINK-END -->
 
 **Deployment status:** GitHub Pages publication pending. Run locally using the instructions below.
 
