@@ -41,9 +41,38 @@
 
 ## 🎯 Business Problem
 
-Enterprise reporting portals must do more than display dashboards. They must determine which users can enter the application, which reports they may access, how report sessions are renewed, and how permission changes are synchronized and audited.
+Enterprise Power BI reports serve a growing number of business users across departments, operational teams, and management levels. However, many of these users only need to consume reports rather than develop or manage them.
 
-This project demonstrates a centralized analytics workspace for a fictional property and facility management business. It pairs a functional browser-based demo with a documented enterprise integration reference for Microsoft Fabric and Power BI Embedded.
+Depending on the existing capacity and licensing model, assigning individual Power BI licenses to every report consumer can significantly increase recurring operational costs as the organization scales.
+
+To address this challenge, the enterprise solution leverages **Microsoft Fabric Apps and Rayfin** to build and host a centralized embedded analytics application, adopting the **Power BI Embedded — App Owns Data** architecture.
+
+Rayfin provides the application development framework, SDK, and backend capabilities, while Microsoft Fabric Apps provides the managed hosting environment.
+
+Instead of granting every business user direct access to Power BI workspaces, the application provides a centralized entry point for authorized report consumption. The backend authenticates with Power BI REST APIs using a **Microsoft Entra ID service principal**, retrieves report metadata, and generates embed tokens after validating user-level report permissions.
+
+### Business Objectives
+
+- **License Cost Optimization:** Reduce dependency on individual Power BI licenses for report consumers through an eligible capacity-based embedding model.
+- **Centralized Report Distribution:** Provide a unified application for accessing enterprise business reports.
+- **Controlled Report Access:** Manage application and report-level permissions independently of direct Power BI workspace access.
+- **Scalable Report Consumption:** Support a growing business audience without relying solely on per-user licensing.
+- **Operational Governance:** Automate permission synchronization, report session renewal, and diagnostic logging.
+- **Fabric-Native Application Development:** Leverage Rayfin and Fabric Apps for integrated application development, backend services, authentication, and hosting.
+
+This portfolio project demonstrates the enterprise architecture through a functional browser-based application for a fictional property and facility management business.
+
+The public demonstration uses synthetic datasets and simulated application services hosted on GitHub Pages, while the technical documentation describes the enterprise integration architecture using Microsoft Fabric Apps, Rayfin, Microsoft Entra ID, and Power BI Embedded.
+
+> Actual licensing requirements and cost savings depend on the selected capacity, application access requirements, embedding configuration, and applicable Microsoft licensing terms.
+
+**Official References:**
+
+- [Microsoft Fabric Apps](https://learn.microsoft.com/en-us/fabric/apps/overview)
+- [Microsoft Rayfin](https://learn.microsoft.com/en-us/fabric/apps/rayfin-overview)
+- [Rayfin SDK — GitHub](https://github.com/microsoft/rayfin)
+- [Power BI Embedded Analytics](https://learn.microsoft.com/en-us/power-bi/developer/azure-pbie-what-is-power-bi-embedded)
+
 
 ## ✨ Key Features
 
