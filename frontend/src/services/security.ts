@@ -5,6 +5,9 @@ export class DemoSecurity {
  private user:User|null=null;
  private cache=new Map<string,{expires:number;reports:readonly Report[]}>();
  constructor(private data:IDataService,private env:IEnvironmentService){}
+ getCurrentUser(): Readonly<User> | null {
+   return this.user;
+ }
  accounts(){return this.data.load('authorized_users');}
  async signIn(id:string){this.signOut();const user=(await this.accounts()).find(u=>u.user_id===id&&u.is_active&&u.is_authorized);if(!user)throw new Error('This demo account does not have application access.');this.user=user;return user;}
  signOut(){this.user=null;this.cache.clear();}
