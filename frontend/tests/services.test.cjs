@@ -1,0 +1,18 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const {DemoSecurity}=require('../.test-build/security.js');
+const {EnvironmentService}=require('../.test-build/environment.js');
+const {OperationsService,comparePermissions}=require('../.test-build/operations.js');
+const {workOrderKPIs}=require('../.test-build/analytics.js');
+const fs=require('node:fs');
+const path=require('node:path');
+const data={async load(name){return JSON.parse(fs.readFileSync(path.join(__dirname,'../../data/synthetic',name+'.json'),'utf8'));},clear(){}};
+const setup=()=>{const env=new EnvironmentService();const security=new DemoSecurity(data,env);return {env,security,ops:new OperationsService(data,env,security)};};
+test('report access requires sign-in',async()=>{await assert.rejects(setup().security.reports());});
+test('all demo personas and sync permissions',async()=>{for(const [id,count] of [['USR001',8],['USR002',8],['USR003',5],['USR004',2]]){const {security}=setup();await security.signIn(id);assert.equal((await security.reports()).length,count);assert.equal(await security.canSync(),id==='USR001');}await assert.rejects(setup().security.signIn('USR005'));});
+test('report denial, renewal and sign-out',async()=>{const {security}=setup();await security.signIn('USR004');await assert.rejects(security.open('RPT002'));const session=await security.open('RPT005');assert.ok(session.expiresAt>Date.now());assert.equal((await security.renew(session)).report.report_id,'RPT005');security.signOut();await assert.rejects(security.renew(session));await assert.rejects(security.reports());});
+test('environment change invalidates report session',async()=>{const {security,env}=setup();await security.signIn('USR001');const session=await security.open('RPT001');env.set('UAT');await assert.rejects(security.renew(session));assert.equal((await security.open('RPT001')).environment,'UAT');});
+test('non-admin cannot access operations',async()=>{const {security,ops}=setup();await security.signIn('USR002');await assert.rejects(ops.history());await assert.rejects(ops.diagnostics());await assert.rejects(ops.run('Succeeded',()=>{}));});
+test('permission snapshot comparison',()=>{const row={environment:'PROD',user_id:'U',report_id:'R',permission:'View',is_active:true};assert.deepEqual(comparePermissions([row,{...row,report_id:'X'},{...row,report_id:'Y'}],[{...row,is_active:false},{...row,report_id:'Z'},{...row,report_id:'Y'}]),{added:1,removed:1,modified:1,unchanged:1});});
+test('sync outcomes, lock and diagnostic correlation',async()=>{const {security,ops}=setup();await security.signIn('USR001');const initial=(await ops.history()).length;const pending=ops.run('Succeeded',()=>{});await assert.rejects(ops.run('Succeeded',()=>{}));const success=await pending;assert.equal(success.permissions_before,success.permissions_after);assert.equal(success.unchanged_count,23);for(const outcome of ['Failed','Timed Out']){const run=await ops.run(outcome,()=>{});assert.equal(run.status,outcome);assert.equal(run.requires_review,true);assert.equal(run.permissions_after,null);assert.ok((await ops.diagnostics()).some(x=>x.sync_id===run.sync_id&&x.level==='ERROR'));}assert.equal((await ops.history()).length,initial+3);});
+test('work order KPI reconciliation',async()=>{const rows=await data.load('fact_work_order');const k=workOrderKPIs(rows);assert.equal(k.total,10000);assert.equal(k.completed,rows.filter(r=>r.status==='Completed').length);assert.equal(k.completionRate,k.completed/k.total);assert.equal(k.total,k.completed+k.open+rows.filter(r=>r.status==='Cancelled').length);assert.equal(workOrderKPIs([]).completionRate,0);});
