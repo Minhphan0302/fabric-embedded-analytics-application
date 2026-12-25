@@ -44,8 +44,7 @@ flowchart TD
 
 ## Public Deployment
 
-Environment selection is a demonstration
-of configuration isolation.
+The public UI uses a fixed simulated PROD context; DEV and UAT remain configuration and test references, not selectable environments in the public UI.
 
 It does not represent three independently
 deployed production environments.

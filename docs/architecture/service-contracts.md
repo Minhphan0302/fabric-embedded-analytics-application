@@ -35,8 +35,7 @@ flowchart TD
 Public demo services are implemented
 using TypeScript and synthetic datasets.
 
-Enterprise reference adapters demonstrate
-integration boundaries without proprietary code.
+Enterprise reference adapters describe integration boundaries for Rayfin backend functions hosted in Microsoft Fabric Apps, without proprietary code or deployed enterprise adapters.
 
 ## Cross-Cutting Concerns
 

@@ -27,7 +27,8 @@ flowchart TD
     DI --> ENT[Enterprise Reference Adapters]
     DI --> MOCK[Public Demo Adapters]
 
-    ENT --> RAY[Rayfin Backend]
+    ENT --> HOST[Microsoft Fabric Apps hosting]
+    HOST --> RAY[Rayfin SDK and backend functions]
     RAY --> PBI[Power BI REST API]
     RAY --> FAB[Microsoft Fabric]
     RAY --> IDP[Identity Provider]
@@ -61,6 +62,8 @@ flowchart TD
 
 Enterprise reference integrations:
 
+- Microsoft Fabric Apps managed hosting
+- Rayfin SDK and CLI for development and deployment
 - Rayfin backend functions
 - Microsoft Fabric SQL
 - Fabric pipeline REST API
@@ -87,6 +90,8 @@ rather than concrete infrastructure providers.
 
 The public demo is independently deployable
 to GitHub Pages.
+
+The enterprise reference uses Fabric Apps hosting and Rayfin development tooling, with Entra ID user authentication and service principal API authentication. Power BI App Owns Data embedding requires eligible capacity and applicable licensing compliance.
 
 Enterprise integration examples are documented
 as reference patterns and are not connected

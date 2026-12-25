@@ -4,7 +4,7 @@
 
 The reference architecture separates identity
 authentication from application authorization
-and report-level authorization.
+and report-level authorization. In the enterprise reference, Microsoft Entra ID authenticates the user, Rayfin backend functions validate trusted caller identity and permissions, and a separate service principal authenticates backend requests to Microsoft APIs. The service principal does not grant end-user report access.
 
 ## Authorization Layers
 

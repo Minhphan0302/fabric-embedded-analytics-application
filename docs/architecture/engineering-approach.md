@@ -3,7 +3,7 @@
 ## Project Objective
 
 Demonstrate enterprise embedded analytics engineering
-using Microsoft Fabric and Power BI integration patterns.
+using Microsoft Fabric Apps, Rayfin and Power BI Embedded integration patterns to address scalable report distribution and per-user licensing costs under eligible capacity and licensing terms.
 
 The public implementation uses synthetic data and
 simulated services without requiring enterprise credentials.
@@ -25,6 +25,8 @@ simulated services without requiring enterprise credentials.
 
 ### Enterprise Reference Architecture
 
+- Microsoft Fabric Apps hosting
+- Rayfin SDK, CLI and backend functions
 - Microsoft Fabric SQL
 - Fabric Pipelines
 - Power BI REST API
@@ -42,7 +44,7 @@ simulated services without requiring enterprise credentials.
 - Interactive analytics dashboards
 - Simulated pipeline execution
 - Permission change tracking
-- Diagnostics dashboard
+- Structured simulated diagnostics
 - GitHub Pages deployment
 
 ## Synthetic Business Domain
