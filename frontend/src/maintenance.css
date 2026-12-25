@@ -1,0 +1,18 @@
+.maintenance-report .report-filters{flex-wrap:wrap}.maintenance-report .business-chart{min-width:0}.maintenance-report .business-chart svg{width:100%;height:auto;max-height:280px}.maintenance-report .report-legend{flex-wrap:wrap}.maintenance-report .business-chart small{color:#52647a}.maintenance-report .report-table{overflow:auto}.maintenance-report .report-table td{white-space:nowrap}
+
+/* Balanced report grid: seven visuals, final row spans both columns. */
+.maintenance-report .wo-grid {align-items:stretch;}
+.maintenance-report .wo-grid > .business-chart:last-child {grid-column:1 / -1;}
+.maintenance-report .wo-grid > .business-chart {display:flex;flex-direction:column;min-width:0;}
+.maintenance-report .wo-grid > .business-chart > svg {flex:0 0 auto;display:block;margin:12px auto 0;}
+.maintenance-report .wo-grid > .business-chart:last-child > svg {max-width:780px;max-height:300px;}
+.maintenance-report .wo-grid > .business-chart:last-child .business-breakdown {width:100%;}
+
+/* Balanced six-chart layout */
+.maintenance-report .wo-grid > .business-chart:last-child {
+    grid-column: auto;
+}
+.maintenance-report .wo-grid > .business-chart:last-child > svg {
+    max-width: 100%;
+    max-height: 280px;
+}

@@ -1,0 +1,9 @@
+.asset-report .report-legend{flex-wrap:wrap}.asset-report .business-chart{min-width:0}.asset-report .business-chart svg{width:100%;height:auto;max-height:260px}.asset-report .report-filters{flex-wrap:wrap}.asset-report .business-chart small{color:#52647a}.asset-report .report-table{overflow:auto}
+
+/* Balanced report grid: seven visuals, final row spans both columns. */
+.asset-report .wo-grid {align-items:stretch;}
+.asset-report .wo-grid > .business-chart:last-child {grid-column:1 / -1;}
+.asset-report .wo-grid > .business-chart {display:flex;flex-direction:column;min-width:0;}
+.asset-report .wo-grid > .business-chart > svg {flex:0 0 auto;display:block;margin:12px auto 0;}
+.asset-report .wo-grid > .business-chart:last-child > svg {max-width:780px;max-height:300px;}
+.asset-report .wo-grid > .business-chart:last-child .business-breakdown {width:100%;}
